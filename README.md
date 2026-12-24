@@ -7,11 +7,11 @@ I build and develop technology products that solve practical business problems, 
 ## Featured projects
 
 ### NormBid
-[![Live website](https://img.shields.io/badge/Website-NormBid-253B72)](https://normbid.com) [![Android app](https://img.shields.io/badge/Android-Google%20Play-168366)](https://play.google.com/store/apps/details?id=com.normbid.app)
+[Live website](https://normbid.com) · [Android app on Google Play](https://play.google.com/store/apps/details?id=com.normbid.app)
 
-A B2B project and vendor management platform that helps organizations organize project requirements, service provider proposals, vendor documentation, and project records in one place.
+I founded and built NormBid, a B2B project and vendor management platform that helps organizations organize project requirements, service provider proposals, vendor documentation, and project records in one place.
 
-- **Role:** Founder & CEO; product strategy and development
+- **Role:** Founder & CEO; product design, development, and launch
 - **Status:** Live web platform and published Android app
 - **Focus:** Business workflow design, software product development, cloud deployment, and mobile distribution
 
